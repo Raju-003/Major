@@ -1,0 +1,5 @@
+{
+  "name": "AWS Cost Optimization Dashboard",
+  "description": "A web-based dashboard that visualizes AWS cost and usage data, identifies optimization opportunities, and demonstrates cost savings. It provides charts for daily costs, service breakdowns, and before/after optimization comparisons.",
+  "requestFramePermissions": []
+}
